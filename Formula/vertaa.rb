@@ -1,8 +1,8 @@
 class Vertaa < Formula
   desc "VertaaUX CLI — UX, accessibility, and conversion audits from the terminal"
   homepage "https://vertaaux.ai"
-  url "https://registry.npmjs.org/@vertaaux/cli/-/cli-0.8.1.tgz"
-  sha256 "a909d61d2159a8139d0fa0c37e5e0f792ba27d1d3c72db2343e17394988612fe"
+  url "https://registry.npmjs.org/@vertaaux/cli/-/cli-0.8.3.tgz"
+  sha256 "92ea33193f1cb1e026114f08b173be195da63c2d5ca3c1f471eb3745b7b265e8"
   license "MIT"
 
   depends_on "node"
@@ -13,6 +13,6 @@ class Vertaa < Formula
   end
 
   test do
-    assert_match "0.8.1", shell_output("#{bin}/vertaa --version")
+    assert_match "0.8.3", shell_output("#{bin}/vertaa --version")
   end
 end
